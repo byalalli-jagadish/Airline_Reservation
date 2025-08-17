@@ -1,6 +1,8 @@
-# SkyWay Airlines Reservation System
+SkyWay Airlines Reservation System
 
-A comprehensive airline reservation system built with Spring Boot (backend) and Vue.js (frontend). This system allows users to search for flights, make bookings, and manage their profiles, while administrators can manage flights, users, and bookings.
+A comprehensive airline reservation system built with Spring Boot (backend) and Vue.js (frontend). This
+ system allows users to search for flights, make bookings, and manage their profiles, while administrator
+rs can manage flights, users, and bookings.
 
 ## Table of Contents
 
@@ -71,53 +73,53 @@ The project follows a client-server architecture with separate frontend and back
 
 ```
 backend/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── com/
-│   │   │       └── skyway/
-│   │   │           └── airline/
-│   │   │               ├── config/           # Configuration classes
-│   │   │               ├── controller/       # REST API controllers
-│   │   │               ├── model/            # Entity classes
-│   │   │               ├── payload/          # Request/Response DTOs
-│   │   │               ├── repository/       # Data access layer
-│   │   │               ├── security/         # Security configuration
-│   │   │               └── service/          # Business logic
-│   │   └── resources/
-│   │       └── application.properties        # Application configuration
-│   └── test/                                 # Test classes
-└── pom.xml                                   # Maven dependencies
+â"œâ"€â"€ src/
+â"‚   â"œâ"€â"€ main/
+â"‚   â"‚   â"œâ"€â"€ java/
+â"‚   â"‚   â"‚   â""â"€â"€ com/
+â"‚   â"‚   â"‚       â""â"€â"€ skyway/
+â"‚   â"‚   â"‚           â""â"€â"€ airline/
+â"‚   â"‚   â"‚               â"œâ"€â"€ config/           # Configuration classes
+â"‚   â"‚   â"‚               â"œâ"€â"€ controller/       # REST API controllers
+â"‚   â"‚   â"‚               â"œâ"€â"€ model/            # Entity classes
+â"‚   â"‚   â"‚               â"œâ"€â"€ payload/          # Request/Response DTOs
+â"‚   â"‚   â"‚               â"œâ"€â"€ repository/       # Data access layer
+â"‚   â"‚   â"‚               â"œâ"€â"€ security/         # Security configuration
+â"‚   â"‚   â"‚               â""â"€â"€ service/          # Business logic
+â"‚   â"‚   â""â"€â"€ resources/
+â"‚   â"‚       â""â"€â"€ application.properties        # Application configuration
+â"‚   â""â"€â"€ test/                                 # Test classes
+â""â"€â"€ pom.xml                                   # Maven dependencies
 ```
 
 ### Frontend Structure
 
 ```
 frontend/
-├── public/                                   # Static assets
-├── src/
-│   ├── assets/                               # Images, fonts, etc.
-│   ├── components/                           # Vue components
-│   │   ├── Admin_Panel.vue                   # Admin dashboard
-│   │   ├── Booking_Confirmation.vue          # Booking confirmation page
-│   │   ├── Booking_New.vue                   # New booking form
-│   │   ├── Home_Page.vue                     # Landing page with flight search
-│   │   ├── Login_Page.vue                    # User login
-│   │   ├── Profile_Page.vue                  # User profile
-│   │   ├── Register_Page.vue                 # User registration
-│   │   └── User_Bookings.vue                 # User's bookings list
-│   ├── router/                               # Vue Router configuration
-│   ├── services/                             # API service classes
-│   │   ├── api.js                            # Axios configuration
-│   │   ├── auth.service.js                   # Authentication service
-│   │   ├── booking.service.js                # Booking API calls
-│   │   └── flight.service.js                 # Flight API calls
-│   ├── App.vue                               # Root component
-│   └── main.js                               # Application entry point
-├── .gitignore
-├── babel.config.js
-├── package.json                              # NPM dependencies
-└── vue.config.js                             # Vue CLI configuration
+â"œâ"€â"€ public/                                   # Static assets
+â"œâ"€â"€ src/
+â"‚   â"œâ"€â"€ assets/                               # Images, fonts, etc.
+â"‚   â"œâ"€â"€ components/                           # Vue components
+â"‚   â"‚   â"œâ"€â"€ Admin_Panel.vue                   # Admin dashboard
+â"‚   â"‚   â"œâ"€â"€ Booking_Confirmation.vue          # Booking confirmation page
+â"‚   â"‚   â"œâ"€â"€ Booking_New.vue                   # New booking form
+â"‚   â"‚   â"œâ"€â"€ Home_Page.vue                     # Landing page with flight search
+â"‚   â"‚   â"œâ"€â"€ Login_Page.vue                    # User login
+â"‚   â"‚   â"œâ"€â"€ Profile_Page.vue                  # User profile
+â"‚   â"‚   â"œâ"€â"€ Register_Page.vue                 # User registration
+â"‚   â"‚   â""â"€â"€ User_Bookings.vue                 # User's bookings list
+â"‚   â"œâ"€â"€ router/                               # Vue Router configuration
+â"‚   â"œâ"€â"€ services/                             # API service classes
+â"‚   â"‚   â"œâ"€â"€ api.js                            # Axios configuration
+â"‚   â"‚   â"œâ"€â"€ auth.service.js                   # Authentication service
+â"‚   â"‚   â"œâ"€â"€ booking.service.js                # Booking API calls
+â"‚   â"‚   â""â"€â"€ flight.service.js                 # Flight API calls
+â"‚   â"œâ"€â"€ App.vue                               # Root component
+â"‚   â""â"€â"€ main.js                               # Application entry point
+â"œâ"€â"€ .gitignore
+â"œâ"€â"€ babel.config.js
+â"œâ"€â"€ package.json                              # NPM dependencies
+â""â"€â"€ vue.config.js                             # Vue CLI configuration
 ```
 
 ## Technologies Used
@@ -152,8 +154,8 @@ frontend/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/skyway-airlines.git
-   cd skyway-airlines
+   git clone https://github.com/byalalli-jagadish/Airline_Reservation.git
+   cd Airline_Reservation
    ```
 
 2. Configure the database in `backend/src/main/resources/application.properties`:
@@ -306,4 +308,9 @@ The backend provides a RESTful API with the following main endpoints:
 
 ---
 
-© 2025 SkyWay Airlines. All rights reserved.
+Â© 2025 SkyWay Airlines. All rights reserved.
+
+## Repository
+
+This project is available on GitHub at: https://github.com/byalalli-jagadish/Airline_Reservation
+Updated by: Jagadish-Byalalli18
